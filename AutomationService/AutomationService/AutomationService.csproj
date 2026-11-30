@@ -38,7 +38,7 @@
         <PackageReference Include="Microsoft.Office.Interop.Word" Version="15.0.4797.1004" />
         <PackageReference Include="Microsoft.Playwright" Version="1.63.0" />
         <PackageReference Include="MimeKit" Version="4.18.1" />
-        <PackageReference Include="Scalar.AspNetCore" Version="2.18.0" />
+        <PackageReference Include="Scalar.AspNetCore" Version="3.3.0" />
         <!-- Explizit gepinnt, um die von Microsoft.Data.Sqlite transitiv gezogene
              SQLitePCLRaw 2.1.11 zu übersteuern (Sicherheitslücke GHSA-2m69-gcr7-jv3q
              in der gebündelten e_sqlite3-Native). Nicht entfernen, bis EF Core eine
