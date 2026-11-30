@@ -44,7 +44,7 @@
              in der gebündelten e_sqlite3-Native). Nicht entfernen, bis EF Core eine
              gepatchte Version transitiv mitbringt. Mit echter Migration verifiziert. -->
         <PackageReference Include="SQLitePCLRaw.bundle_e_sqlite3" Version="3.0.5" />
-        <PackageReference Include="Swashbuckle.AspNetCore" Version="10.3.0" />
+        <PackageReference Include="Swashbuckle.AspNetCore" Version="11.0.1" />
         <!-- Explizit gepinnt, um die von MimeKit 4.18.1 transitiv gezogene
              System.Security.Cryptography.Pkcs 10.0.0 zu übersteuern
              (CVE-2026-84008 / GHSA-846f-f764-76mx und CVE-2026-70162 /
