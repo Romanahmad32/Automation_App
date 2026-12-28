@@ -8,7 +8,7 @@
     </PropertyGroup>
 
     <ItemGroup>
-        <PackageReference Include="DocX" Version="5.2.0" />
+        <PackageReference Include="DocX" Version="6.1.0" />
         <PackageReference Include="FreeSpire.Doc" Version="14.4.0" />
         <PackageReference Include="MailKit" Version="4.18.1" />
         <PackageReference Include="Microsoft.AspNetCore.OpenApi" Version="10.0.13" />
